@@ -17,14 +17,14 @@ Otvori lokalnu adresu koju Vite ispiše. Kalendar radi odmah. Rezervacije se ču
 
 ## HTML i CSS
 
-U `index.html` i `en.html` nalazi se kompletan sadržaj na oba jezika. Četiri dodatne HTML stranice sadrže privatnost i uslove. Sve ih možeš direktno uređivati. Stilovi su u `src/style.css`, a slike i favicon u `public/`. Dijeljeni predložak u `scripts/pages.mjs` služi za veće promjene kroz sve jezike. Nakon uređivanja predloška upotrijebi `npm run pages`. Ta komanda ponovo generiše šest HTML stranica.
+U `index.html` i `en.html` nalazi se kompletan sadržaj na oba jezika. Četiri dodatne HTML stranice sadrže privatnost i uslove. Sve ih možeš direktno uređivati. Stilovi su u `src/style.css`, slike su u `images/`, a favicon u korijenu projekta. Dijeljeni predložak u `scripts/pages.mjs` služi za veće promjene kroz sve jezike. Nakon uređivanja predloška upotrijebi `npm run pages`. Ta komanda ponovo generiše šest HTML stranica.
 
 ```sh
 npm run build
 npm run preview
 ```
 
-ZIP uključuje i izgrađeni direktorij `dist/`. Za statički pregled možeš otvoriti njegov `index.html`. Za interakciju s kalendarom i asistentom koristi lokalni server ili javnu demonstraciju. U sekciji Projekti klik na fotografiju otvara galeriju LiquidDrag. Strelice na tastaturi mijenjaju sliku, a Escape zatvara galeriju.
+ZIP uključuje i izgrađeni direktorij `dist/`. Za statički pregled možeš dvoklikom otvoriti izvorni ili izgrađeni `index.html`. Za interakciju s kalendarom i asistentom koristi lokalni server ili javnu demonstraciju. U sekciji Projekti klik na fotografiju otvara galeriju LiquidDrag. Strelice na tastaturi mijenjaju sliku, a Escape zatvara galeriju.
 
 ## Rezervacije i asistent
 

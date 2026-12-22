@@ -64,7 +64,10 @@ if (document.querySelector("#launcher")) {
   const dialog = document.querySelector("#gallery-dialog");
   let release = null;
   for (const trigger of document.querySelectorAll("[data-gallery]")) {
-    trigger.addEventListener("click", async () => {
+    trigger.addEventListener("click", async (event) => {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
+        return;
+      event.preventDefault();
       const { openGallery } = await import("./gallery.jsx");
       release = openGallery(dialog, Number(trigger.dataset.gallery));
       dialog.showModal();

@@ -20,7 +20,16 @@ export default defineConfig(({ mode }) => {
       },
     ],
     build: {
+      assetsInlineLimit: 0,
       rollupOptions: {
+        output: {
+          assetFileNames(asset) {
+            const name = asset.names?.[0] || "";
+            if (name.endsWith(".webp")) return "images/[name][extname]";
+            if (name === "favicon.svg") return "favicon.svg";
+            return "assets/[name]-[hash][extname]";
+          },
+        },
         input: [
           "index.html",
           "en.html",

@@ -1,15 +1,13 @@
 @font-face {
   font-family: Onest;
-  src: url("@fontsource-variable/onest/files/onest-latin-wght-normal.woff2")
-    format("woff2");
+  src: url("./fonts/onest-latin-wght-normal.woff2") format("woff2");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
 }
 @font-face {
   font-family: Onest;
-  src: url("@fontsource-variable/onest/files/onest-latin-ext-wght-normal.woff2")
-    format("woff2");
+  src: url("./fonts/onest-latin-ext-wght-normal.woff2") format("woff2");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
@@ -428,6 +426,7 @@ summary {
   min-width: 0;
 }
 .project-img {
+  display: block;
   position: relative;
   padding: 0;
   width: 100%;
