@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Ritam Studio connects an assistant to a shared calendar for small businesses. Explore our services and try a booking."
+    />
+    <title>Ritam Studio · Fewer messages. More time.</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-head">
+      <div class="wrap head-inner">
+        <a class="brand" href="./en.html" aria-label="Ritam Studio"
+          ><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="5.2">
+              <path d="M5 27 12 15M12 32 24 10M22 32 34 10M32 27l6-11" />
+            </g></svg
+          ><span>ritam<span class="brand-dot">.</span></span></a
+        >
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="#usluge">Services</a><a href="#projekti">Projects</a
+          ><a href="#cjenovnik">Pricing</a><a href="#kontakt">Contact</a>
+        </nav>
+        <div class="head-tools">
+          <a class="lang" href="./index.html" lang="bs" hreflang="bs" aria-label="Bosanski">BS</a
+          ><button class="icon-button js" id="theme" aria-label="Switch theme">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-sun-moon"
+              aria-hidden="true"
+            >
+              <path d="M12 2v2"></path>
+              <path
+                d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"
+              ></path>
+              <path d="M16 12a4 4 0 0 0-4-4"></path>
+              <path d="m19 5-1.256 1.256"></path>
+              <path d="M20 12h2"></path>
+            </svg></button
+          ><a class="btn header-book" href="#kalendar"
+            >Book a demo
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-up-right"
+              aria-hidden="true"
+            >
+              <path d="M7 7h10v10"></path>
+              <path d="M7 17 17 7"></path></svg></a
+          ><button
+            id="menu"
+            class="icon-button js"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Menu"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-menu"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dash"></span>Automation studio</p>
+          <h1><span class="sr">Ritam Studio. </span>Fewer messages.<br /><em>More time.</em></h1>
+          <p class="lede">
+            We connect an AI assistant to your calendar. Clients get an answer and book a time while
+            you focus on your work.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#kalendar"
+              >Book a demo
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-up-right"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg></a
+            ><a class="text-link" href="#proces"
+              >How it works
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-down"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14"></path>
+                <path d="m19 12-7 7-7-7"></path></svg
+            ></a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <div class="photo">
+            <img
+              src="./images/clock.webp"
+              fetchpriority="high"
+              width="1400"
+              height="933"
+              alt="An orange flip clock on a sunlit studio surface"
+            />
+          </div>
+          <figcaption>
+            <span class="live-dot"></span> Sarajevo, BA <span class="clock-rule"></span
+            ><span id="local-clock">Europe/Sarajevo</span>
+          </figcaption>
+        </figure>
+      </section>
+      <div class="use-strip">
+        <div class="wrap strip-inner">
+          <span>Designed for</span
+          ><b
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-scissors"
+              aria-hidden="true"
+            >
+              <circle cx="6" cy="6" r="3"></circle>
+              <path d="M8.12 8.12 12 12"></path>
+              <path d="M20 4 8.12 15.88"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <path d="M14.8 14.8 20 20"></path></svg
+            >Salons</b
+          ><b
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-activity"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+              ></path></svg
+            >Movement studios</b
+          ><b
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-amphora"
+              aria-hidden="true"
+            >
+              <path d="M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8"></path>
+              <path d="M10 5H8a2 2 0 0 0 0 4h.68"></path>
+              <path d="M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8"></path>
+              <path d="M14 5h2a2 2 0 0 1 0 4h-.68"></path>
+              <path d="M18 22H6"></path>
+              <path d="M9 2h6"></path></svg
+            >Workshops</b
+          >
+        </div>
+        <div class="wrap evidence">
+          <p>
+            On Square Appointments, 64% of bookings in 2023 were made outside the typical 9-to-5
+            hours.
+            <a
+              href="https://squareup.com/ca/en/press/client-loyalty-in-the-beauty-industry-ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Square ↗</a
+            >
+          </p>
+        </div>
+      </div>
+      <section id="usluge" class="section wrap split">
+        <div>
+          <p class="kicker"><span class="dash"></span>About us</p>
+          <h2>While you work, <em>who replies?</em></h2>
+          <p>
+            Ritam grew out of my hobby of building small web tools. I want people who work with
+            their hands and their clients to spend less time managing appointments.
+          </p>
+        </div>
+        <div class="lines">
+          <article>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-message-circle"
+              aria-hidden="true"
+            >
+              <path
+                d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+              ></path>
+            </svg>
+            <div>
+              <h3>One question, a clear answer</h3>
+              <p>
+                During a treatment or class, the assistant explains services, duration and prices
+                from an agreed knowledge base.
+              </p>
+            </div>
+          </article>
+          <article>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-calendar-days"
+              aria-hidden="true"
+            >
+              <path d="M8 2v3"></path>
+              <path d="M16 2v3"></path>
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <path d="M3 9h18"></path>
+              <path d="M8 13h.01"></path>
+              <path d="M12 13h.01"></path>
+              <path d="M16 13h.01"></path>
+              <path d="M8 17h.01"></path>
+              <path d="M12 17h.01"></path>
+              <path d="M16 17h.01"></path>
+            </svg>
+            <div>
+              <h3>One shared schedule</h3>
+              <p>
+                Clients choose from open slots. The site and assistant share a calendar, and a
+                confirmed slot is taken immediately.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="projekti" class="section tinted">
+        <div class="wrap">
+          <p class="kicker"><span class="dash"></span>Concept projects</p>
+          <div class="section-title">
+            <h2>Ritam at work.</h2>
+            <p>Three fictional businesses show how one system fits three different working days.</p>
+          </div>
+          <div class="projects">
+            <article>
+              <button
+                class="project-img js"
+                type="button"
+                data-gallery="0"
+                aria-label="Open gallery · Studio Forma"
+              >
+                <img
+                  src="./images/project-0.webp"
+                  alt="Steel scissors and a comb on a sage surface"
+                  loading="lazy"
+                  width="724"
+                  height="724"
+                /><span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.65"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-aperture"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m14.31 8 5.74 9.94"></path>
+                    <path d="M9.69 8h11.48"></path>
+                    <path d="m7.38 12 5.74-9.94"></path>
+                    <path d="M9.69 16 3.95 6.06"></path>
+                    <path d="M14.31 16H2.83"></path>
+                    <path d="m16.62 12-5.74 9.94"></path></svg
+                ></span></button
+              ><noscript
+                ><img
+                  src="./images/project-0.webp"
+                  alt="Steel scissors and a comb on a sage surface"
+                  width="724"
+                  height="724" /></noscript
+              ><small>Hair salon</small>
+              <h3>Studio Forma</h3>
+              <p>
+                A cut and a blow-dry take different amounts of time. Clients see openings that fit
+                the service they choose.
+              </p>
+            </article>
+            <article>
+              <button
+                class="project-img js"
+                type="button"
+                data-gallery="1"
+                aria-label="Open gallery · Pokret"
+              >
+                <img
+                  src="./images/project-1.webp"
+                  alt="A blue Pilates mat beside a wooden exercise block"
+                  loading="lazy"
+                  width="724"
+                  height="724"
+                /><span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.65"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-aperture"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m14.31 8 5.74 9.94"></path>
+                    <path d="M9.69 8h11.48"></path>
+                    <path d="m7.38 12 5.74-9.94"></path>
+                    <path d="M9.69 16 3.95 6.06"></path>
+                    <path d="M14.31 16H2.83"></path>
+                    <path d="m16.62 12-5.74 9.94"></path></svg
+                ></span></button
+              ><noscript
+                ><img
+                  src="./images/project-1.webp"
+                  alt="A blue Pilates mat beside a wooden exercise block"
+                  width="724"
+                  height="724" /></noscript
+              ><small>Pilates studio</small>
+              <h3>Pokret</h3>
+              <p>
+                A newcomer asks about beginner classes. The assistant explains the options and
+                points them to the schedule.
+              </p>
+            </article>
+            <article>
+              <button
+                class="project-img js"
+                type="button"
+                data-gallery="2"
+                aria-label="Open gallery · Glina"
+              >
+                <img
+                  src="./images/project-2.webp"
+                  alt="A ceramic vase with a pottery carving tool"
+                  loading="lazy"
+                  width="724"
+                  height="724"
+                /><span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.65"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-aperture"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m14.31 8 5.74 9.94"></path>
+                    <path d="M9.69 8h11.48"></path>
+                    <path d="m7.38 12 5.74-9.94"></path>
+                    <path d="M9.69 16 3.95 6.06"></path>
+                    <path d="M14.31 16H2.83"></path>
+                    <path d="m16.62 12-5.74 9.94"></path></svg
+                ></span></button
+              ><noscript
+                ><img
+                  src="./images/project-2.webp"
+                  alt="A ceramic vase with a pottery carving tool"
+                  width="724"
+                  height="724" /></noscript
+              ><small>Creative workshop</small>
+              <h3>Glina</h3>
+              <p>
+                A pottery workshop publishes weekend sessions. Visitors choose a date and save it to
+                their calendar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="proces" class="section wrap split">
+        <div>
+          <p class="kicker"><span class="dash"></span>Process</p>
+          <h2>From question <em>to booking.</em></h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Ask the assistant</h3>
+              <p>Type a question or pick one of the suggested topics.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Pick a time</h3>
+              <p>Open the calendar from the chat or the page and find an available slot.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Confirm and save</h3>
+              <p>Confirm the slot and download a file for your calendar.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="cjenovnik" class="section tinted">
+        <div class="wrap">
+          <p class="kicker"><span class="dash"></span>Pricing</p>
+          <div class="section-title">
+            <h2>Choose your rhythm.</h2>
+            <p>Illustrative monthly plans for this student concept. The demo is free.</p>
+          </div>
+          <div class="plans">
+            <article>
+              <h3>Solo</h3>
+              <p>For independent professionals.</p>
+              <div class="price">49 <span>KM / mo.</span></div>
+              <ul>
+                <li>One calendar</li>
+                <li>Booking page</li>
+                <li>Live availability</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:adnan.ba.fetic@gmail.com?subject=Ritam%20%C2%B7%20Solo"
+                >Ask about this plan
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-up-right"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
+              ></a>
+            </article>
+            <article>
+              <h3>Studio</h3>
+              <p>For teams answering repeat questions.</p>
+              <div class="price">99 <span>KM / mo.</span></div>
+              <ul>
+                <li>Everything in Solo</li>
+                <li>FAQ assistant</li>
+                <li>Booking from the chat</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:adnan.ba.fetic@gmail.com?subject=Ritam%20%C2%B7%20Studio"
+                >Ask about this plan
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-up-right"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
+              ></a>
+            </article>
+            <article>
+              <h3>Partner</h3>
+              <p>For businesses with multiple workflows.</p>
+              <div class="price">189 <span>KM / mo.</span></div>
+              <ul>
+                <li>Everything in Studio</li>
+                <li>Custom workflows</li>
+                <li>Agreed technical support</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:adnan.ba.fetic@gmail.com?subject=Ritam%20%C2%B7%20Partner"
+                >Ask about this plan
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-up-right"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section wrap split">
+        <div>
+          <p class="kicker"><span class="dash"></span>FAQ</p>
+          <h2>Common questions.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>
+              Can I try a booking?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              Yes. Choose an available demo slot and confirm. That slot then disappears from
+              availability for all visitors.
+            </p>
+          </details>
+          <details>
+            <summary>
+              What can the assistant answer?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              It knows the services, plans, example projects and booking rules. For a custom quote
+              it will direct you to the studio.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Do I need to share personal details?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              Only a date and time are needed for a demo booking. Keep the confirmation if you want
+              to cancel later.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Which time zone does the calendar use?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              All slots use Sarajevo time. The calendar file imports in the local time zone of your
+              device.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="kalendar" class="book-section">
+        <div class="section wrap split">
+          <div>
+            <p class="kicker"><span class="dash"></span>Demo calendar</p>
+            <h2>Find <em>a time.</em></h2>
+            <p>
+              Try a 30-minute booking in our shared demo calendar. For a real conversation, get in
+              touch by email.
+            </p>
+            <span class="time-note"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-clock-3"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6h4"></path>
+              </svg>
+              Europe/Sarajevo</span
+            >
+          </div>
+          <div id="booking-root" class="booking-box">
+            <p>Enable JavaScript to choose a slot, or contact us by email.</p>
+            <a href="mailto:adnan.ba.fetic@gmail.com"
+              >Email
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-up-right"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="kontakt">
+      <div class="wrap">
+        <div class="foot-top">
+          <div>
+            <a class="brand" href="./en.html" aria-label="Ritam Studio"
+              ><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true">
+                <g stroke="currentColor" stroke-width="5.2">
+                  <path d="M5 27 12 15M12 32 24 10M22 32 34 10M32 27l6-11" />
+                </g></svg
+              ><span>ritam<span class="brand-dot">.</span></span></a
+            >
+            <p>Appointment automation studio</p>
+          </div>
+          <div>
+            <h2>Contact</h2>
+            <div class="socials">
+              <a href="mailto:adnan.ba.fetic@gmail.com"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-mail"
+                  aria-hidden="true"
+                >
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                </svg>
+                Email</a
+              ><a
+                href="https://www.linkedin.com/in/adnanfetic/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-link"
+                  aria-hidden="true"
+                >
+                  <path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"></path>
+                  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"></path>
+                  <path d="m9 15 6-6"></path>
+                </svg>
+                LinkedIn</a
+              ><a
+                href="https://www.instagram.com/adnqn_26.05/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-camera"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"
+                  ></path>
+                  <circle cx="12" cy="13" r="3"></circle>
+                </svg>
+                Instagram</a
+              ><a
+                href="https://www.facebook.com/profile.php?id=61586881935319"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-users-round lucide-users-2"
+                  aria-hidden="true"
+                >
+                  <path d="M18 21a8 8 0 0 0-16 0"></path>
+                  <circle cx="10" cy="8" r="5"></circle>
+                  <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"></path>
+                </svg>
+                Facebook</a
+              ><a href="https://github.com/Adnan19f" target="_blank" rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-code-xml lucide-code-2"
+                  aria-hidden="true"
+                >
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>
+                GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© 2026 Ritam Studio · Student project created with AI assistance</span>
+          <div><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms of use</a></div>
+        </div>
+      </div>
+    </footer>
+    <button class="launcher js" id="launcher" aria-expanded="false" aria-controls="chat-panel">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="19"
+        height="19"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.65"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="lucide lucide-message-circle"
+        aria-hidden="true"
+      >
+        <path
+          d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+        ></path></svg
+      ><span>Ask Ritam</span>
+    </button>
+    <aside id="chat-panel" hidden></aside>
+    <dialog id="gallery-dialog">
+      <form method="dialog">
+        <button class="icon-button" aria-label="Close">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-x"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </form>
+      <div id="gallery-root"></div>
+    </dialog>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

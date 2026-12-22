@@ -1,0 +1,6 @@
+.git
+.vercel
+.env*
+.ritam-data
+node_modules
+dist

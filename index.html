@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="bs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Ritam Studio povezuje AI asistenta i kalendar za male biznise. Istraži usluge i isprobaj rezervaciju."
+    />
+    <title>Ritam Studio · Manje poruka. Više vremena.</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script src="/theme.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Preskoči na sadržaj</a>
+    <header class="site-head">
+      <div class="wrap head-inner">
+        <a class="brand" href="./index.html" aria-label="Ritam Studio"
+          ><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true">
+            <g stroke="currentColor" stroke-width="5.2">
+              <path d="M5 27 12 15M12 32 24 10M22 32 34 10M32 27l6-11" />
+            </g></svg
+          ><span>ritam<span class="brand-dot">.</span></span></a
+        >
+        <nav id="main-nav" aria-label="Glavna navigacija">
+          <a href="#usluge">Usluge</a><a href="#projekti">Projekti</a
+          ><a href="#cjenovnik">Cjenovnik</a><a href="#kontakt">Kontakt</a>
+        </nav>
+        <div class="head-tools">
+          <a class="lang" href="./en.html" lang="en" hreflang="en" aria-label="English">EN</a
+          ><button class="icon-button js" id="theme" aria-label="Promijeni temu">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="19"
+              height="19"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-sun-moon"
+              aria-hidden="true"
+            >
+              <path d="M12 2v2"></path>
+              <path
+                d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715"
+              ></path>
+              <path d="M16 12a4 4 0 0 0-4-4"></path>
+              <path d="m19 5-1.256 1.256"></path>
+              <path d="M20 12h2"></path>
+            </svg></button
+          ><a class="btn header-book" href="#kalendar"
+            >Rezerviši demo
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-arrow-up-right"
+              aria-hidden="true"
+            >
+              <path d="M7 7h10v10"></path>
+              <path d="M7 17 17 7"></path></svg></a
+          ><button
+            id="menu"
+            class="icon-button js"
+            aria-expanded="false"
+            aria-controls="main-nav"
+            aria-label="Meni"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-menu"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16"></path>
+              <path d="M4 12h16"></path>
+              <path d="M4 19h16"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dash"></span>Studio za automatizaciju</p>
+          <h1><span class="sr">Ritam Studio. </span>Manje poruka.<br /><em>Više vremena.</em></h1>
+          <p class="lede">
+            Povezujemo AI asistenta i tvoj kalendar. Klijenti dobiju odgovor i rezervišu termin dok
+            se ti posvetiš svom poslu.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#kalendar"
+              >Rezerviši demo
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-up-right"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg></a
+            ><a class="text-link" href="#proces"
+              >Kako radi
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-down"
+                aria-hidden="true"
+              >
+                <path d="M12 5v14"></path>
+                <path d="m19 12-7 7-7-7"></path></svg
+            ></a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <div class="photo">
+            <img
+              src="./images/clock.webp"
+              fetchpriority="high"
+              width="1400"
+              height="933"
+              alt="Narandžasti stoni sat s preklopnim brojčanikom"
+            />
+          </div>
+          <figcaption>
+            <span class="live-dot"></span> Sarajevo, BA <span class="clock-rule"></span
+            ><span id="local-clock">Europe/Sarajevo</span>
+          </figcaption>
+        </figure>
+      </section>
+      <div class="use-strip">
+        <div class="wrap strip-inner">
+          <span>Dizajnirano za</span
+          ><b
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-scissors"
+              aria-hidden="true"
+            >
+              <circle cx="6" cy="6" r="3"></circle>
+              <path d="M8.12 8.12 12 12"></path>
+              <path d="M20 4 8.12 15.88"></path>
+              <circle cx="6" cy="18" r="3"></circle>
+              <path d="M14.8 14.8 20 20"></path></svg
+            >Salone</b
+          ><b
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-activity"
+              aria-hidden="true"
+            >
+              <path
+                d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+              ></path></svg
+            >Studije pokreta</b
+          ><b
+            ><svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="25"
+              height="25"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-amphora"
+              aria-hidden="true"
+            >
+              <path d="M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8"></path>
+              <path d="M10 5H8a2 2 0 0 0 0 4h.68"></path>
+              <path d="M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8"></path>
+              <path d="M14 5h2a2 2 0 0 1 0 4h-.68"></path>
+              <path d="M18 22H6"></path>
+              <path d="M9 2h6"></path></svg
+            >Radionice</b
+          >
+        </div>
+        <div class="wrap evidence">
+          <p>
+            Na platformi Square Appointments 64% rezervacija u 2023. napravljeno je izvan perioda od
+            9 do 17 sati.
+            <a
+              href="https://squareup.com/ca/en/press/client-loyalty-in-the-beauty-industry-ca"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Square ↗</a
+            >
+          </p>
+        </div>
+      </div>
+      <section id="usluge" class="section wrap split">
+        <div>
+          <p class="kicker"><span class="dash"></span>O nama</p>
+          <h2>Dok ti radiš, <em>ko odgovara?</em></h2>
+          <p>
+            Ritam je nastao iz mog hobija, izrade malih web alata. Želim pomoći ljudima koji rade
+            rukama i s klijentima da im organizacija termina uzima manje vremena.
+          </p>
+        </div>
+        <div class="lines">
+          <article>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-message-circle"
+              aria-hidden="true"
+            >
+              <path
+                d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+              ></path>
+            </svg>
+            <div>
+              <h3>Jedno pitanje, jasan odgovor</h3>
+              <p>
+                Dok traje tretman ili čas, asistent objašnjava usluge, trajanje i cijene iz
+                dogovorene baze znanja.
+              </p>
+            </div>
+          </article>
+          <article>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.65"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-calendar-days"
+              aria-hidden="true"
+            >
+              <path d="M8 2v3"></path>
+              <path d="M16 2v3"></path>
+              <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+              <path d="M3 9h18"></path>
+              <path d="M8 13h.01"></path>
+              <path d="M12 13h.01"></path>
+              <path d="M16 13h.01"></path>
+              <path d="M8 17h.01"></path>
+              <path d="M12 17h.01"></path>
+              <path d="M16 17h.01"></path>
+            </svg>
+            <div>
+              <h3>Jedan raspored za sve</h3>
+              <p>
+                Klijent bira iz slobodnih termina. Isti raspored koriste stranica i asistent, a
+                potvrđeni termin odmah se zauzima.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="projekti" class="section tinted">
+        <div class="wrap">
+          <p class="kicker"><span class="dash"></span>Konceptni projekti</p>
+          <div class="section-title">
+            <h2>Ritam u praksi.</h2>
+            <p>
+              Tri zamišljena biznisa, tri primjera kako se isti sistem prilagođava različitom radnom
+              danu.
+            </p>
+          </div>
+          <div class="projects">
+            <article>
+              <button
+                class="project-img js"
+                type="button"
+                data-gallery="0"
+                aria-label="Otvori galeriju · Studio Forma"
+              >
+                <img
+                  src="./images/project-0.webp"
+                  alt="Metalne makaze i češalj na zelenoj podlozi"
+                  loading="lazy"
+                  width="724"
+                  height="724"
+                /><span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.65"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-aperture"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m14.31 8 5.74 9.94"></path>
+                    <path d="M9.69 8h11.48"></path>
+                    <path d="m7.38 12 5.74-9.94"></path>
+                    <path d="M9.69 16 3.95 6.06"></path>
+                    <path d="M14.31 16H2.83"></path>
+                    <path d="m16.62 12-5.74 9.94"></path></svg
+                ></span></button
+              ><noscript
+                ><img
+                  src="./images/project-0.webp"
+                  alt="Metalne makaze i češalj na zelenoj podlozi"
+                  width="724"
+                  height="724" /></noscript
+              ><small>Frizerski salon</small>
+              <h3>Studio Forma</h3>
+              <p>
+                Šišanje i feniranje imaju različito trajanje. Klijent bira uslugu i vidi termine u
+                koje ona stane.
+              </p>
+            </article>
+            <article>
+              <button
+                class="project-img js"
+                type="button"
+                data-gallery="1"
+                aria-label="Otvori galeriju · Pokret"
+              >
+                <img
+                  src="./images/project-1.webp"
+                  alt="Plava prostirka za pilates i drveni blok"
+                  loading="lazy"
+                  width="724"
+                  height="724"
+                /><span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.65"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-aperture"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m14.31 8 5.74 9.94"></path>
+                    <path d="M9.69 8h11.48"></path>
+                    <path d="m7.38 12 5.74-9.94"></path>
+                    <path d="M9.69 16 3.95 6.06"></path>
+                    <path d="M14.31 16H2.83"></path>
+                    <path d="m16.62 12-5.74 9.94"></path></svg
+                ></span></button
+              ><noscript
+                ><img
+                  src="./images/project-1.webp"
+                  alt="Plava prostirka za pilates i drveni blok"
+                  width="724"
+                  height="724" /></noscript
+              ><small>Pilates studio</small>
+              <h3>Pokret</h3>
+              <p>
+                Polaznik pita za početničku grupu. Asistent objašnjava razliku između časova i
+                upućuje ga na raspored.
+              </p>
+            </article>
+            <article>
+              <button
+                class="project-img js"
+                type="button"
+                data-gallery="2"
+                aria-label="Otvori galeriju · Glina"
+              >
+                <img
+                  src="./images/project-2.webp"
+                  alt="Keramička vaza i alat za oblikovanje gline"
+                  loading="lazy"
+                  width="724"
+                  height="724"
+                /><span
+                  ><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.65"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-aperture"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <path d="m14.31 8 5.74 9.94"></path>
+                    <path d="M9.69 8h11.48"></path>
+                    <path d="m7.38 12 5.74-9.94"></path>
+                    <path d="M9.69 16 3.95 6.06"></path>
+                    <path d="M14.31 16H2.83"></path>
+                    <path d="m16.62 12-5.74 9.94"></path></svg
+                ></span></button
+              ><noscript
+                ><img
+                  src="./images/project-2.webp"
+                  alt="Keramička vaza i alat za oblikovanje gline"
+                  width="724"
+                  height="724" /></noscript
+              ><small>Kreativna radionica</small>
+              <h3>Glina</h3>
+              <p>
+                Radionica keramike objavljuje vikend termine. Posjetilac bira datum i sprema termin
+                u svoj kalendar.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="proces" class="section wrap split">
+        <div>
+          <p class="kicker"><span class="dash"></span>Proces</p>
+          <h2>Od pitanja <em>do termina.</em></h2>
+        </div>
+        <ol class="steps">
+          <li>
+            <span>01</span>
+            <div>
+              <h3>Pitaj asistenta</h3>
+              <p>Napiši šta te zanima ili izaberi jednu od ponuđenih tema.</p>
+            </div>
+          </li>
+          <li>
+            <span>02</span>
+            <div>
+              <h3>Izaberi vrijeme</h3>
+              <p>Otvori kalendar iz razgovora ili direktno sa stranice. Pronađi slobodan termin.</p>
+            </div>
+          </li>
+          <li>
+            <span>03</span>
+            <div>
+              <h3>Potvrdi i spremi</h3>
+              <p>Potvrdi izbor i preuzmi datoteku za svoj kalendar.</p>
+            </div>
+          </li>
+        </ol>
+      </section>
+      <section id="cjenovnik" class="section tinted">
+        <div class="wrap">
+          <p class="kicker"><span class="dash"></span>Cjenovnik</p>
+          <div class="section-title">
+            <h2>Izaberi svoj ritam.</h2>
+            <p>Primjeri mjesečnih paketa za ovaj studentski koncept. Demonstracija je besplatna.</p>
+          </div>
+          <div class="plans">
+            <article>
+              <h3>Solo</h3>
+              <p>Za samostalni početak.</p>
+              <div class="price">49 <span>KM / mj.</span></div>
+              <ul>
+                <li>Jedan kalendar</li>
+                <li>Stranica za rezervacije</li>
+                <li>Pregled slobodnih termina</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:adnan.ba.fetic@gmail.com?subject=Ritam%20%C2%B7%20Solo"
+                >Pitaj za paket
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-up-right"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
+              ></a>
+            </article>
+            <article>
+              <h3>Studio</h3>
+              <p>Za tim koji često odgovara na ista pitanja.</p>
+              <div class="price">99 <span>KM / mj.</span></div>
+              <ul>
+                <li>Sve iz paketa Solo</li>
+                <li>AI asistent za česta pitanja</li>
+                <li>Rezervacija kroz razgovor</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:adnan.ba.fetic@gmail.com?subject=Ritam%20%C2%B7%20Studio"
+                >Pitaj za paket
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-up-right"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
+              ></a>
+            </article>
+            <article>
+              <h3>Partner</h3>
+              <p>Za posao sa više radnih tokova.</p>
+              <div class="price">189 <span>KM / mj.</span></div>
+              <ul>
+                <li>Sve iz paketa Studio</li>
+                <li>Prilagođavanje procesa</li>
+                <li>Dogovorena tehnička podrška</li>
+              </ul>
+              <a
+                class="text-link"
+                href="mailto:adnan.ba.fetic@gmail.com?subject=Ritam%20%C2%B7%20Partner"
+                >Pitaj za paket
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-arrow-up-right"
+                  aria-hidden="true"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path></svg
+              ></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section wrap split">
+        <div>
+          <p class="kicker"><span class="dash"></span>FAQ</p>
+          <h2>Česta pitanja.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>
+              Mogu li isprobati rezervaciju?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              Da. Izaberi slobodan termin u demonstracijskom kalendaru i potvrdi ga. Zauzeti termin
+              nestaje iz ponude za sve posjetioce.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Na šta asistent zna odgovoriti?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              Poznaje usluge, pakete, prikazane projekte i pravila rezervacije. Za individualnu
+              ponudu uputit će te na kontakt studija.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Trebam li ostaviti lične podatke?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              Za probnu rezervaciju dovoljni su datum i vrijeme. Spremi potvrdu ako želiš kasnije
+              otkazati termin.
+            </p>
+          </details>
+          <details>
+            <summary>
+              U kojoj su vremenskoj zoni termini?
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-plus"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14"></path>
+                <path d="M12 5v14"></path>
+              </svg>
+            </summary>
+            <p>
+              Svi termini prikazani su po vremenu Sarajeva. Datoteka za kalendar uvozi se u lokalno
+              vrijeme tvog uređaja.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section id="kalendar" class="book-section">
+        <div class="section wrap split">
+          <div>
+            <p class="kicker"><span class="dash"></span>Demo kalendar</p>
+            <h2>Nađimo <em>termin.</em></h2>
+            <p>
+              Isprobaj rezervaciju od 30 minuta. Ovo je probni raspored studija. Za stvarni razgovor
+              javi se e-mailom.
+            </p>
+            <span class="time-note"
+              ><svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="17"
+                height="17"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-clock-3"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6h4"></path>
+              </svg>
+              Europe/Sarajevo</span
+            >
+          </div>
+          <div id="booking-root" class="booking-box">
+            <p>Za izbor termina uključi JavaScript ili nam se javi e-mailom.</p>
+            <a href="mailto:adnan.ba.fetic@gmail.com"
+              >Email
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.65"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-arrow-up-right"
+                aria-hidden="true"
+              >
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="kontakt">
+      <div class="wrap">
+        <div class="foot-top">
+          <div>
+            <a class="brand" href="./index.html" aria-label="Ritam Studio"
+              ><svg viewBox="0 0 42 42" width="40" height="40" fill="none" aria-hidden="true">
+                <g stroke="currentColor" stroke-width="5.2">
+                  <path d="M5 27 12 15M12 32 24 10M22 32 34 10M32 27l6-11" />
+                </g></svg
+              ><span>ritam<span class="brand-dot">.</span></span></a
+            >
+            <p>Studio za automatizaciju termina</p>
+          </div>
+          <div>
+            <h2>Kontakt</h2>
+            <div class="socials">
+              <a href="mailto:adnan.ba.fetic@gmail.com"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-mail"
+                  aria-hidden="true"
+                >
+                  <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                </svg>
+                Email</a
+              ><a
+                href="https://www.linkedin.com/in/adnanfetic/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-link"
+                  aria-hidden="true"
+                >
+                  <path d="m11 6 1.5-1.5a5 5 0 0 1 8.415 3.51A5 5 0 0 1 19.5 11.5L18 13"></path>
+                  <path d="m13 18-1.5 1.5a5 5 0 0 1-8.415-3.51A5 5 0 0 1 4.5 12.5L6 11"></path>
+                  <path d="m9 15 6-6"></path>
+                </svg>
+                LinkedIn</a
+              ><a
+                href="https://www.instagram.com/adnqn_26.05/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-camera"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z"
+                  ></path>
+                  <circle cx="12" cy="13" r="3"></circle>
+                </svg>
+                Instagram</a
+              ><a
+                href="https://www.facebook.com/profile.php?id=61586881935319"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-users-round lucide-users-2"
+                  aria-hidden="true"
+                >
+                  <path d="M18 21a8 8 0 0 0-16 0"></path>
+                  <circle cx="10" cy="8" r="5"></circle>
+                  <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"></path>
+                </svg>
+                Facebook</a
+              ><a href="https://github.com/Adnan19f" target="_blank" rel="noopener noreferrer"
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.65"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-code-xml lucide-code-2"
+                  aria-hidden="true"
+                >
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>
+                GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="foot-base">
+          <span>© 2026 Ritam Studio · Studentski projekat uz podršku AI alata</span>
+          <div>
+            <a href="./privatnost.html">Privatnost</a><a href="./uslovi.html">Uslovi korištenja</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <button class="launcher js" id="launcher" aria-expanded="false" aria-controls="chat-panel">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="19"
+        height="19"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.65"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="lucide lucide-message-circle"
+        aria-hidden="true"
+      >
+        <path
+          d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+        ></path></svg
+      ><span>Pitaj Ritam</span>
+    </button>
+    <aside id="chat-panel" hidden></aside>
+    <dialog id="gallery-dialog">
+      <form method="dialog">
+        <button class="icon-button" aria-label="Zatvori">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.65"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-x"
+            aria-hidden="true"
+          >
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </form>
+      <div id="gallery-root"></div>
+    </dialog>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
