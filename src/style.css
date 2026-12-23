@@ -1003,7 +1003,12 @@ dialog form {
   color: var(--muted);
 }
 .reel.pinned {
-  height: 300svh;
+  height: calc(100svh + var(--reel-travel));
+}
+@media (prefers-reduced-motion: reduce) {
+  .reel.pinned {
+    height: calc(100svh + min(var(--reel-travel), 200svh));
+  }
 }
 .reel.pinned .reel-pin {
   min-height: 100svh;

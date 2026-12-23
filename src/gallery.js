@@ -13,6 +13,12 @@ export function initGallery(section) {
   const buttons = [...controls.querySelectorAll("button")];
   const reduced = matchMedia("(prefers-reduced-motion: reduce)");
   const last = images.length - 1;
+  // Distances in small viewport heights: hold each still briefly, then scrub the wipe.
+  const holdSvh = 25;
+  const transitionSvh = 250;
+  const stepSvh = holdSvh + transitionSvh;
+  const travelSvh = last * stepSvh + holdSvh;
+  section.style.setProperty("--reel-travel", travelSvh + "svh");
   let active = -1,
     position = 0,
     frame = 0,
@@ -87,10 +93,14 @@ export function initGallery(section) {
       0,
       1,
     );
-    const raw = clamp(offset * images.length - 0.5, 0, last);
-    const whole = Math.floor(raw),
-      f = clamp((raw - whole - 0.15) / 0.7, 0, 1);
-    show(whole + f * f * (3 - 2 * f), stamp);
+    const distance = offset * travelSvh;
+    const slide = Math.min(last, Math.floor(distance / stepSvh));
+    const mix = clamp(
+      (distance - slide * stepSvh - holdSvh) / transitionSvh,
+      0,
+      1,
+    );
+    show(slide + mix, stamp);
   }
   function refresh() {
     if (!frame) frame = requestAnimationFrame(paint);
@@ -109,7 +119,7 @@ export function initGallery(section) {
       const start = scrollY + section.getBoundingClientRect().top;
       const travel = section.offsetHeight - pin.offsetHeight;
       window.scrollTo({
-        top: start + ((next + 0.5) / images.length) * travel,
+        top: start + ((next * stepSvh + holdSvh / 2) / travelSvh) * travel,
         behavior: reduced.matches ? "instant" : "smooth",
       });
     } else show(next, performance.now());

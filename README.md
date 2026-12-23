@@ -24,7 +24,7 @@ npm run build
 npm run preview
 ```
 
-ZIP uključuje i izgrađeni direktorij `dist/`. Za statički pregled možeš dvoklikom otvoriti izvorni ili izgrađeni `index.html`. Za interakciju s kalendarom i asistentom koristi lokalni server ili javnu demonstraciju. Skrolanje kroz sekciju Projekti prikazuje Studio Forma, Autoservis i Vikendice. Dostupne su i strelice, tastatura i horizontalni potez prstom. Svako dugme za pretplatu otvara isti meme, a Escape zatvara prikaz.
+ZIP uključuje i izgrađeni direktorij `dist/`. Za statički pregled možeš dvoklikom otvoriti izvorni ili izgrađeni `index.html`. Za interakciju s kalendarom i asistentom koristi lokalni server ili javnu demonstraciju. Skrolanje kroz sekciju Projekti prikazuje Studio Forma, Autoservis i Vikendice. Svaki LiquidDrag prijelaz prati 250 svh skrolanja (dvije i po visine ekrana), a puni prikaz pojedine slike zauzima dodatnih 25 svh. Skrolanje prema gore vraća prijelaz unazad. Dostupne su i strelice, tastatura i horizontalni potez prstom. Svako dugme za pretplatu otvara isti meme, a Escape zatvara prikaz.
 
 ## Rezervacije i asistent
 
