@@ -25,7 +25,7 @@ export default defineConfig(({ mode }) => {
         output: {
           assetFileNames(asset) {
             const name = asset.names?.[0] || "";
-            if (name.endsWith(".webp")) return "images/[name][extname]";
+            if (/\.(?:webp|jpg)$/.test(name)) return "images/[name][extname]";
             if (name === "favicon.svg") return "favicon.svg";
             return "assets/[name]-[hash][extname]";
           },

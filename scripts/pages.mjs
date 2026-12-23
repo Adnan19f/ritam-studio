@@ -10,9 +10,6 @@ import {
   SunMoon,
   Menu,
   Clock3,
-  Scissors,
-  Activity,
-  Amphora,
   Mail,
   Link as LinkIcon,
   Camera,
@@ -21,7 +18,7 @@ import {
   CalendarDays,
   Plus,
   X,
-  Aperture,
+  ArrowLeft,
 } from "lucide-react";
 
 const icon = (component, size = 20) =>
@@ -37,7 +34,7 @@ for (const lang of ["bs", "en"]) {
   const privacy = t("privatnost.html", "privacy.html"),
     terms = t("uslovi.html", "terms.html");
   const brand = `<a class="brand" href="./${home}" aria-label="Ritam Studio">${logo}<span>ritam<span class="brand-dot">.</span></span></a>`;
-  const booking = t("Rezerviši demo", "Book a demo");
+  const booking = t("Rezerviši termin", "Book a slot");
   const navLinks = [
     [t("Usluge", "Services"), "usluge"],
     [t("Projekti", "Projects"), "projekti"],
@@ -46,39 +43,42 @@ for (const lang of ["bs", "en"]) {
   ];
   const projects = [
     [
+      "studio-forma",
       "Studio Forma",
       t("Frizerski salon", "Hair salon"),
       t(
-        "Šišanje i feniranje imaju različito trajanje. Klijent bira uslugu i vidi termine u koje ona stane.",
-        "A cut and a blow-dry take different amounts of time. Clients see openings that fit the service they choose.",
+        "Klijent pita za šišanje sutra u 15 sati. Asistent provjerava raspored salona i potvrđuje termin.",
+        "A client asks for a haircut tomorrow at 3 pm. The assistant checks the salon’s schedule and confirms the appointment.",
       ),
       t(
-        "Metalne makaze i češalj na zelenoj podlozi",
-        "Steel scissors and a comb on a sage surface",
-      ),
-    ],
-    [
-      "Pokret",
-      t("Pilates studio", "Pilates studio"),
-      t(
-        "Polaznik pita za početničku grupu. Asistent objašnjava razliku između časova i upućuje ga na raspored.",
-        "A newcomer asks about beginner classes. The assistant explains the options and points them to the schedule.",
-      ),
-      t(
-        "Plava prostirka za pilates i drveni blok",
-        "A blue Pilates mat beside a wooden exercise block",
+        "Makaze i češalj uz primjer razgovora o šišanju sutra u 15 sati.",
+        "Scissors and comb beside a Bosnian chat confirming a haircut for tomorrow at 3 pm.",
       ),
     ],
     [
-      "Glina",
-      t("Kreativna radionica", "Creative workshop"),
+      "autoservis",
+      t("Autoservis", "Auto service"),
+      t("Servis vozila", "Vehicle maintenance"),
       t(
-        "Radionica keramike objavljuje vikend termine. Posjetilac bira datum i sprema termin u svoj kalendar.",
-        "A pottery workshop publishes weekend sessions. Visitors choose a date and save it to their calendar.",
+        "Vozač traži mali servis u petak u 10. Jedno pitanje je dovoljno da radionica i vozač dogovore vrijeme.",
+        "A driver asks for routine maintenance on Friday at 10 am. One exchange is enough for the workshop and the driver to agree on a time.",
       ),
       t(
-        "Keramička vaza i alat za oblikovanje gline",
-        "A ceramic vase with a pottery carving tool",
+        "Ključ i privjesak automobila uz razgovor o malom servisu u petak u 10.",
+        "Spanner and car key beside a Bosnian chat confirming a service for Friday at 10 am.",
+      ),
+    ],
+    [
+      "vikendice",
+      t("Vikendice", "Holiday cabins"),
+      t("Rezervacije smještaja", "Holiday rentals"),
+      t(
+        "Gost pita je li vikendica slobodna za vikend. Asistent provjerava datume i gost dobija potvrdu rezervacije.",
+        "A guest asks whether a cabin is free for the weekend. The assistant checks the dates and the guest receives a booking confirmation.",
+      ),
+      t(
+        "Ključ od kuće i fenjer uz potvrdu rezervacije za vikend.",
+        "House key and lantern beside a Bosnian chat confirming a weekend stay.",
       ),
     ],
   ];
@@ -120,7 +120,7 @@ for (const lang of ["bs", "en"]) {
   const calendarLink = `<a class="btn primary" href="#kalendar">${booking} ${icon(ArrowUpRight, 18)}</a>`;
   function header(other, inner) {
     const base = inner ? "./" + home : "";
-    return `<a class="skip" href="#main">${t("Preskoči na sadržaj", "Skip to content")}</a><header class="site-head"><div class="wrap head-inner">${brand}<nav id="main-nav" aria-label="${t("Glavna navigacija", "Main navigation")}">${navLinks.map(([name, id]) => `<a href="${base}#${id}">${name}</a>`).join("")}</nav><div class="head-tools"><a class="lang" href="./${other}" lang="${en ? "bs" : "en"}" hreflang="${en ? "bs" : "en"}" aria-label="${en ? "Bosanski" : "English"}">${en ? "BS" : "EN"}</a><button class="icon-button js" id="theme" aria-label="${t("Promijeni temu", "Switch theme")}">${icon(SunMoon, 19)}</button><a class="btn header-book" href="${base}#kalendar">${booking} ${icon(ArrowUpRight, 16)}</a><button id="menu" class="icon-button js" aria-expanded="false" aria-controls="main-nav" aria-label="${t("Meni", "Menu")}">${icon(Menu)}</button></div></div></header>`;
+    return `<a class="skip" href="#main">${t("Preskoči na sadržaj", "Skip to content")}</a><header class="site-head"><div class="wrap head-inner">${brand}<nav id="main-nav" aria-label="${t("Glavna navigacija", "Main navigation")}">${navLinks.map(([name, id]) => `<a href="${base}#${id}">${name}</a>`).join("")}</nav><div class="head-tools"><a class="lang" href="./${other}${inner ? "" : "#vrh"}" lang="${en ? "bs" : "en"}" hreflang="${en ? "bs" : "en"}" aria-label="${en ? "Bosanski" : "English"}">${en ? "BS" : "EN"}</a><button class="icon-button js" id="theme" aria-label="${t("Promijeni temu", "Switch theme")}">${icon(SunMoon, 19)}</button><a class="btn header-book" href="${base}#kalendar">${booking} ${icon(ArrowUpRight, 16)}</a><button id="menu" class="icon-button js" aria-expanded="false" aria-controls="main-nav" aria-label="${t("Meni", "Menu")}">${icon(Menu)}</button></div></div></header>`;
   }
   function footer() {
     const socials = [
@@ -178,18 +178,12 @@ for (const lang of ["bs", "en"]) {
   ];
   const homepage = `<main id="main">
 <section class="hero wrap"><div class="hero-copy">${eyebrow(t("Studio za automatizaciju", "Automation studio"))}<h1><span class="sr">Ritam Studio. </span>${t("Manje poruka.<br><em>Više vremena.</em>", "Fewer messages.<br><em>More time.</em>")}</h1><p class="lede">${t("Povezujemo AI asistenta i tvoj kalendar. Klijenti dobiju odgovor i rezervišu termin dok se ti posvetiš svom poslu.", "We connect an AI assistant to your calendar. Clients get an answer and book a time while you focus on your work.")}</p><div class="hero-actions">${calendarLink}<a class="text-link" href="#proces">${t("Kako radi", "How it works")} ${icon(ArrowDown, 16)}</a></div></div>
-<figure class="hero-art"><div class="photo"><img src="./images/clock.webp" fetchpriority="high" width="1400" height="933" alt="${t("Narandžasti stoni sat s preklopnim brojčanikom", "An orange flip clock on a sunlit studio surface")}"></div><figcaption><span class="live-dot"></span> Sarajevo, BA <span class="clock-rule"></span><span id="local-clock">Europe/Sarajevo</span></figcaption></figure></section>
-<div class="use-strip"><div class="wrap strip-inner"><span>${t("Dizajnirano za", "Designed for")}</span>${[
-    [Scissors, t("Salone", "Salons")],
-    [Activity, t("Studije pokreta", "Movement studios")],
-    [Amphora, t("Radionice", "Workshops")],
-  ]
-    .map(([i, n]) => `<b>${icon(i, 25)}${n}</b>`)
-    .join(
-      "",
-    )}</div><div class="wrap evidence"><p>${t("Na platformi Square Appointments 64% rezervacija u 2023. napravljeno je izvan perioda od 9 do 17 sati.", "On Square Appointments, 64% of bookings in 2023 were made outside the typical 9-to-5 hours.")} <a href="https://squareup.com/ca/en/press/client-loyalty-in-the-beauty-industry-ca" target="_blank" rel="noopener noreferrer">Square ↗</a></p></div></div>
+<figure class="hero-art"><img src="./images/neural-brain.webp" fetchpriority="high" width="128" height="106" alt="${t("Mozak prikazan mrežom povezanih tačaka", "A brain formed by a network of connected points")}"></figure></section>
 <section id="usluge" class="section wrap split"><div>${eyebrow(t("O nama", "About us"))}<h2>${t("Dok ti radiš, <em>ko odgovara?</em>", "While you work, <em>who replies?</em>")}</h2><p>${t("Ritam je nastao iz mog hobija, izrade malih web alata. Želim pomoći ljudima koji rade rukama i s klijentima da im organizacija termina uzima manje vremena.", "Ritam grew out of my hobby of building small web tools. I want people who work with their hands and their clients to spend less time managing appointments.")}</p></div><div class="lines"><article>${icon(MessageCircle)}<div><h3>${t("Jedno pitanje, jasan odgovor", "One question, a clear answer")}</h3><p>${t("Dok traje tretman ili čas, asistent objašnjava usluge, trajanje i cijene iz dogovorene baze znanja.", "During a treatment or class, the assistant explains services, duration and prices from an agreed knowledge base.")}</p></div></article><article>${icon(CalendarDays)}<div><h3>${t("Jedan raspored za sve", "One shared schedule")}</h3><p>${t("Klijent bira iz slobodnih termina. Isti raspored koriste stranica i asistent, a potvrđeni termin odmah se zauzima.", "Clients choose from open slots. The site and assistant share a calendar, and a confirmed slot is taken immediately.")}</p></div></article></div></section>
-<section id="projekti" class="section tinted"><div class="wrap">${eyebrow(t("Konceptni projekti", "Concept projects"))}<div class="section-title"><h2>${t("Ritam u praksi.", "Ritam at work.")}</h2><p>${t("Tri zamišljena biznisa, tri primjera kako se isti sistem prilagođava različitom radnom danu.", "Three fictional businesses show how one system fits three different working days.")}</p></div><div class="projects">${projects.map(([name, category, desc, alt], i) => `<article><a class="project-img" href="./images/project-${i}.webp" data-gallery="${i}" aria-label="${t("Otvori galeriju", "Open gallery")} · ${name}"><img src="./images/project-${i}.webp" alt="${alt}" loading="lazy" width="724" height="724"><span>${icon(Aperture, 18)}</span></a><small>${category}</small><h3>${name}</h3><p>${desc}</p></article>`).join("")}</div></div></section>
+<section id="projekti" class="reel tinted" aria-labelledby="reel-title"><div class="reel-pin"><div class="reel-inner wrap"><header>${eyebrow(t("Konceptni projekti", "Concept projects"))}<h2 id="reel-title">${t("Ritam u praksi.", "Ritam at work.")}</h2></header>
+<div class="projects">${projects.map(([file, name, category, desc, alt]) => `<article><img class="project-img" src="./images/${file}.jpg" width="1248" height="832" loading="lazy" alt="${alt}"><div class="project-copy"><small>${category}</small><h3>${name}</h3><p>${desc}</p></div></article>`).join("")}
+<canvas class="reel-canvas" aria-hidden="true" hidden></canvas>
+<div class="reel-controls" role="group" aria-label="${t("Listanje projekata", "Browse projects")}" hidden><button type="button" data-step="-1" aria-label="${t("Prethodni projekat", "Previous project")}">${icon(ArrowLeft)}</button><span class="reel-count" aria-live="polite"></span><button type="button" data-step="1" aria-label="${t("Sljedeći projekat", "Next project")}">${icon(ArrowRight)}</button></div></div></div></div></section>
 <section id="proces" class="section wrap split"><div>${eyebrow(t("Proces", "Process"))}<h2>${t("Od pitanja <em>do termina.</em>", "From question <em>to booking.</em>")}</h2></div><ol class="steps">${[
     [
       t("Pitaj asistenta", "Ask the assistant"),
@@ -226,7 +220,7 @@ for (const lang of ["bs", "en"]) {
           .map((v) => `<li>${v}</li>`)
           .join(
             "",
-          )}</ul><a class="text-link" href="mailto:${email}?subject=Ritam%20%C2%B7%20${name}">${t("Pitaj za paket", "Ask about this plan")} ${icon(ArrowUpRight, 16)}</a></article>`,
+          )}</ul><a class="btn primary plan-cta" href="./images/one-prompt.jpg" aria-haspopup="dialog" data-plan="${name}">${t("Pretplati se", "Subscribe")} ${icon(ArrowUpRight, 18)}</a></article>`,
     )
     .join("")}</div></div></section>
 <section class="section wrap split"><div>${eyebrow("FAQ")}<h2>${t("Česta pitanja.", "Common questions.")}</h2></div><div class="faq">${faqs.map(([q, a]) => `<details><summary>${q} ${icon(Plus, 17)}</summary><p>${a}</p></details>`).join("")}</div></section>
@@ -331,7 +325,7 @@ for (const lang of ["bs", "en"]) {
       file,
       await format(
         `<!DOCTYPE html>
-<html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="${t("Ritam Studio povezuje AI asistenta i kalendar za male biznise. Istraži usluge i isprobaj rezervaciju.", "Ritam Studio connects an assistant to a shared calendar for small businesses. Explore our services and try a booking.")}"><title>Ritam Studio · ${title}</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./src/style.css"><script type="module" src="./src/theme.js"></script></head><body>${header(other, inner)}${body}${footer()}${inner ? "" : `<button class="launcher js" id="launcher" aria-expanded="false" aria-controls="chat-panel">${icon(MessageCircle, 19)}<span>${t("Pitaj Ritam", "Ask Ritam")}</span></button><aside id="chat-panel" hidden></aside><dialog id="gallery-dialog"><form method="dialog"><button class="icon-button" aria-label="${t("Zatvori", "Close")}">${icon(X)}</button></form><div id="gallery-root"></div></dialog>`}<script type="module" src="./src/main.js"></script></body></html>`,
+<html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="description" content="${t("Ritam Studio povezuje AI asistenta i kalendar za male biznise. Istraži usluge i isprobaj rezervaciju.", "Ritam Studio connects an assistant to a shared calendar for small businesses. Explore our services and try a booking.")}"><title>Ritam Studio · ${title}</title><link rel="icon" href="./favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./src/style.css"><script type="module" src="./src/theme.js"></script></head><body id="vrh">${header(other, inner)}${body}${footer()}${inner ? "" : `<button class="launcher js" id="launcher" aria-expanded="false" aria-controls="chat-panel">${icon(MessageCircle, 19)}<span>${t("Pitaj Ritam", "Ask Ritam")}</span></button><aside id="chat-panel" hidden></aside><dialog id="plan-dialog" aria-labelledby="plan-title"><div class="meme-bar"><h2 id="plan-title">${t("Demo pretplata", "Demo subscription")}</h2><form method="dialog"><button class="icon-button" aria-label="${t("Zatvori", "Close")}" autofocus>${icon(X)}</button></form></div><img src="./images/one-prompt.jpg" width="1152" height="864" loading="lazy" alt="The website is built with only one prompt bro, what did you expect 😭🙏"></dialog>`}<script type="module" src="./src/main.js"></script></body></html>`,
         { parser: "html", printWidth: 100 },
       ),
     );

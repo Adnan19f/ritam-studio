@@ -12,8 +12,8 @@ export const answers = {
     "Let’s choose a 30-minute demo slot. The calendar shows current openings in Sarajevo time. Your selection becomes a booking once you confirm it.",
   ],
   projects: [
-    "Studio Forma je primjer za salon, Pokret za pilates, a Glina za radionice keramike. Sva tri su konceptni projekti.",
-    "Studio Forma illustrates a salon, Pokret a Pilates studio and Glina a pottery workshop. All three are concept projects.",
+    "Studio Forma je primjer za salon, Autoservis za održavanje vozila, a Vikendice za rezervacije smještaja. Sva tri su konceptni projekti.",
+    "Studio Forma illustrates a salon, Auto service a workshop and Holiday cabins a vacation rental. All three are concept projects.",
   ],
   contact: [
     "Za individualnu ponudu javi se na adnan.ba.fetic@gmail.com. U podnožju stranice su i profili studija.",

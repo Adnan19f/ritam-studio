@@ -24,7 +24,7 @@ npm run build
 npm run preview
 ```
 
-ZIP uključuje i izgrađeni direktorij `dist/`. Za statički pregled možeš dvoklikom otvoriti izvorni ili izgrađeni `index.html`. Za interakciju s kalendarom i asistentom koristi lokalni server ili javnu demonstraciju. U sekciji Projekti klik na fotografiju otvara galeriju LiquidDrag. Strelice na tastaturi mijenjaju sliku, a Escape zatvara galeriju.
+ZIP uključuje i izgrađeni direktorij `dist/`. Za statički pregled možeš dvoklikom otvoriti izvorni ili izgrađeni `index.html`. Za interakciju s kalendarom i asistentom koristi lokalni server ili javnu demonstraciju. Skrolanje kroz sekciju Projekti prikazuje Studio Forma, Autoservis i Vikendice. Dostupne su i strelice, tastatura i horizontalni potez prstom. Svako dugme za pretplatu otvara isti meme, a Escape zatvara prikaz.
 
 ## Rezervacije i asistent
 
@@ -34,4 +34,4 @@ Na Vercelu dva serverska endpointa koriste privatno Blob spremište i uslovne up
 
 ## Vizuelni materijal i izvori
 
-Logo i favicon su originalni. Fotografije su generisane za ovaj projekat. Onest se isporučuje lokalno, Georgia koristi sistemski font. GSAP pokreće uvodnu animaciju, a React Bits LiquidDrag služi za galeriju. Licence za Onest i LiquidDrag nalaze se u `licenses/`. Podatak o navikama rezervisanja vodi na [Squareovo istraživanje](https://squareup.com/ca/en/press/client-loyalty-in-the-beauty-industry-ca).
+Logo i favicon su originalni. Autor je dostavio grafiku mozga za naslovnicu, tri ilustracije projekata i meme za cjenovnik. Onest se isporučuje lokalno, Georgia koristi sistemski font. GSAP pokreće uvodnu animaciju, a React Bits LiquidDrag služi za galeriju. Licence za Onest i LiquidDrag nalaze se u `licenses/`.
